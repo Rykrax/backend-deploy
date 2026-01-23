@@ -11,6 +11,13 @@ app.get("/", (req, res) => {
     });
 })
 
+app.get("/user", (req, res) => {
+    res.send({
+        status: 200,
+        message: "Get user"
+    });
+})
+
 app.listen(port, () => {
     console.log(`App running on port: ${port}`);
 })
